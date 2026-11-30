@@ -1,1 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>haiyun | projects</title>
+    <meta name="description" content="Projects">
+    <meta name="theme-color" content="#202124">
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="shortcut icon" href="favicon.ico">
+
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body bgcolor="#202124" text="#e8eaed" link="#aac7ff" vlink="#aac7ff" alink="#ec407e">
+    <nav id="nav">
+        <a href="index.html" class="nav_btn">ABOUT ME</a> | <a href="careers.html" class="nav_btn">CAREER</a> | <a href="connect.html" class="nav_btn">CONNECT</a> | <a href="goals.html" class="nav_btn">GOALS</a> | <a href="projects.html" class="nav_btn">PROJECTS</a>
+    </nav>
+    <br>
+    <main id="main">
+        <h1>1000 Words</h1>
+      <p>
+It's often said that a picture is worth a thousand words. In this case, it's worth a thousand 16-bit words.
+
+This program takes 2000-byte text files and deterministically generates 50×40 PPM images.
+<br><br>Process:
+The file is hashed, and every character is mapped to an RGB triplet.
+
+Modulo arithmetic is then used to extract parameters from the hash. Depending on these parameters, a combination of the following will be applied:<br>
+
+- harmonize_RGBs(): Converts RGB to HSV, constrains hue/saturation/lightness, then converts back to RGB.
+
+- Pixel sort along each row
+
+- Pixel sort along each column</p>
+      <img src="1000w.jpg" alt="sample output from 1000 words -- blue and purple pixels streak from left to right" width="100%" height="100%" loading="lazy">
+    </main>
+    <br>
+    <footer class="fixed"> 
+        <p>Haiyun He -- hhaiyun@outlook.com <time datetime="2026-11-29" id="lastEdited">EDITED: 2026-11-29</time></p>
+    </footer> 
+</body>
+
+</html>
