@@ -30,12 +30,19 @@ This program takes 2000-byte text files and deterministically generates 50×40 P
 The file is hashed, and every character is mapped to an RGB triplet.
 
 Modulo arithmetic is then used to extract parameters from the hash. Depending on these parameters, a combination of the following will be applied:<br>
-
-- harmonize_RGBs(): Converts RGB to HSV, constrains hue/saturation/lightness, then converts back to RGB.
-
-- Pixel sort along each row
-
+- harmonize_RGBs(): Converts RGB to HSV, constrains hue/saturation/lightness, then converts back to RGB.<br>
+- Pixel sort along each row<br>
 - Pixel sort along each column</p>
+        <code>HSV analogous_colour(float base_hue, unsigned long checksum, float spread = 20.0)
+{
+    static std::mt19937 rng(checksum);
+    std::uniform_real_distribution<float> hue_shift(-spread, spread);
+    std::uniform_real_distribution<float> sat(0.5, 0.9);
+    std::uniform_real_distribution<float> val(0.5, 0.9);
+
+    float h = std::fmod((base_hue + hue_shift(rng) + 360.0), 360.0);
+    return {h, sat(rng), val(rng)};
+}</code>
         <p>Undergraduate competency: use of engineering tools -- selecting and applying modern tools, software, and instruments, and understanding their limits.</p>
       <img src="1000w.png" alt="sample output from 1000 words -- multicoloured pixels streak from right to left" width="100%" height="100%" loading="lazy">
     </main>
