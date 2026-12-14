@@ -43,7 +43,7 @@ a {
     color: var(--colour-secondary);
 }
 
-img, iframe {
+img, iframe, video {
     width: 100%;
     display: block;
 }
