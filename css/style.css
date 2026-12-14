@@ -57,6 +57,12 @@ a:hover {
     color: var(--colour-secondary);
 }
 
+h2 {
+    line-height: 1;
+    font-size: 18px;
+    color: var(--colour-secondary);
+}
+
 .fixed {
     position: fixed;
     bottom: 0;
